@@ -1,0 +1,16 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "fumadocs-core": "17.0.4",
+    "fumadocs-mdx": "16.1.6",
+    "fumadocs-plandalf": "https://github.com/plandalf/fumadocs-plandalf/releases/download/v1.0.0/fumadocs-plandalf-1.0.0.tgz",
+    "fumadocs-ui": "17.0.4",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  }
+}

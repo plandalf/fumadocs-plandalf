@@ -1,0 +1,35 @@
+{
+  "name": "fumadocs-plandalf",
+  "version": "1.0.0",
+  "author": "Plandalf",
+  "license": "MIT",
+  "description": "Buy buttons, inline Checkouts and Deadline timers for Fumadocs MDX",
+  "keywords": [
+    "fumadocs",
+    "mdx",
+    "checkout",
+    "plandalf"
+  ],
+  "repository": "github:plandalf/fumadocs-plandalf",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./remark": "./remark.js"
+  },
+  "files": [
+    "index.js",
+    "markup.js",
+    "client.js",
+    "remark.js",
+    "logo.png",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node --test test.js",
+    "lint": "for f in *.js; do node --check $f || exit 1; done"
+  },
+  "peerDependencies": {
+    "react": "^19",
+    "fumadocs-core": "^17"
+  }
+}
